@@ -2,6 +2,10 @@
 # sinon son empreinte SHA-256 ne correspondrait plus à celle écrite dans le rapport.
 data/*.log -text
 
+# Le rapport HTML est produit par report.py : GitHub ne doit pas le compter dans les
+# langages du dépôt (ses images intégrées le feraient passer pour un projet HTML).
+rapport/*.html linguist-generated
+
 # Fichiers binaires : aucune conversion, aucun diff texte.
 *.png binary
 *.pdf binary
