@@ -1,0 +1,8 @@
+# Configuration de bandit (audit de sécurité du code, étape 3).
+# Commande : bandit -c bandit.yaml -r sshdetect report.py tests -f txt -o docs/bandit_rapport.txt
+#
+# B101 (assert_used) est ignoré dans les fichiers de tests, et seulement là : pytest
+# repose sur assert, et les tests ne font pas partie de l'outil livré. Le code de
+# l'outil (sshdetect/ et report.py) reste contrôlé par B101. Voir docs/audit_bandit.md.
+assert_used:
+  skips: ["tests/test_*.py", "*/tests/test_*.py"]

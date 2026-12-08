@@ -1,0 +1,7 @@
+# Le journal analysé est une preuve : Git ne doit jamais modifier ses fins de ligne,
+# sinon son empreinte SHA-256 ne correspondrait plus à celle écrite dans le rapport.
+data/*.log -text
+
+# Fichiers binaires : aucune conversion, aucun diff texte.
+*.png binary
+*.pdf binary

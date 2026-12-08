@@ -1,0 +1,10 @@
+# Environnement virtuel et caches Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Fichiers locaux, hors du dépôt
+.claude/
+project/
+rendu/
